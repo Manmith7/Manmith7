@@ -26,6 +26,21 @@
 - 🧩 500+ LeetCode problems solved
 - 📍 Hyderabad, India — open to **SDE-1 / Full Stack** roles in Hyderabad, Bengaluru and Remote-India. Immediate joiner
 
+### 📊 GitHub stats
+
+<p align="center">
+  <img height="170" alt="Manmith Gopari's GitHub stats — total stars earned, total commits, total pull requests, total issues and repositories contributed to" src="https://github-readme-stats.vercel.app/api?username=Manmith7&show_icons=true&count_private=true&hide_border=true&hide_rank=true&bg_color=111827&title_color=38bdf8&icon_color=38bdf8&text_color=e5e7eb&cache_seconds=86400" />
+  <img height="170" alt="Manmith Gopari's most used languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Manmith7&layout=compact&hide_border=true&bg_color=111827&title_color=38bdf8&text_color=e5e7eb&langs_count=6&cache_seconds=86400" />
+</p>
+
+<p align="center">
+  <img alt="Manmith Gopari's contributions in numbers — total contributions, current streak and longest streak" src="https://github-readme-streak-stats.herokuapp.com/?user=Manmith7&hide_border=true&background=111827&stroke=38bdf8&ring=38bdf8&fire=38bdf8&currStreakNum=e5e7eb&sideNums=e5e7eb&currStreakLabel=38bdf8&sideLabels=e5e7eb&dates=9ca3af" />
+</p>
+
+<p align="center">
+  <a href="https://github.com/Manmith7?tab=followers"><img alt="GitHub followers" src="https://img.shields.io/github/followers/Manmith7?label=Followers&style=flat-square&color=111827&labelColor=38bdf8" /></a>
+</p>
+
 ### 🛠️ Tech stack
 
 <p>
