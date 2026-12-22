@@ -10,6 +10,7 @@
 </p>
 
 <p align="center">
+  <a href="https://manmith-portfolio.vercel.app"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-See%20my%20work-2340E8?style=for-the-badge&logo=vercel&logoColor=white" /></a>
   <a href="https://www.linkedin.com/in/manmithgopari/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Manmith%20Gopari-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="https://thefestoon.com"><img alt="Festoon" src="https://img.shields.io/badge/Festoon-thefestoon.com-111827?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
   <a href="mailto:manmithgopari7@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-manmithgopari7%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
